@@ -77,7 +77,9 @@ button {
   gap: 0.35rem;
 }
 
-.navigation button {
+.navigation a {
+  display: inline-flex;
+  align-items: center;
   min-height: 2.5rem;
   padding: 0.45rem 0.9rem;
   border: 1px solid transparent;
@@ -86,13 +88,14 @@ button {
   color: #d4def0;
   font-size: 0.9rem;
   font-weight: 600;
+  text-decoration: none;
 }
 
-.navigation button:hover {
+.navigation a:hover {
   background: #203252;
 }
 
-.navigation button[aria-current='page'] {
+.navigation a[aria-current='page'] {
   border-color: #3c5580;
   background: #263e67;
   color: #fff;
@@ -131,6 +134,7 @@ h1 {
   border: 1px solid transparent;
   border-radius: 0.55rem;
   font-weight: 600;
+  text-decoration: none;
 }
 
 .primary {
